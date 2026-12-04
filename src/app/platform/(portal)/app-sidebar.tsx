@@ -62,28 +62,31 @@ export function AppSidebar() {
 
   return (
     <Sidebar collapsible="icon" className="border-r border-sidebar-border">
-      <SidebarHeader className="gap-4 px-3 py-3">
+      <SidebarHeader className="gap-4 px-3 py-3 group-data-[collapsible=icon]:gap-0 group-data-[collapsible=icon]:p-2">
         <Link
           href="/platform/dashboard"
           aria-label="GymSaaS platform dashboard"
-          className="flex items-center gap-3 rounded-md outline-none focus-visible:ring-2 focus-visible:ring-sidebar-ring"
+          className="flex items-center gap-3 rounded-md outline-none focus-visible:ring-2 focus-visible:ring-sidebar-ring group-data-[collapsible=icon]:justify-center"
         >
-          <span className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-brand-primary text-brand-foreground">
+          <span className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-brand-primary text-brand-foreground group-data-[collapsible=icon]:size-8">
             <Dumbbell className="size-5" />
           </span>
           <span className="truncate text-lg font-bold tracking-tight group-data-[collapsible=icon]:hidden">
             GymSaaS<span className="text-brand-accent">.</span>
           </span>
         </Link>
-        <div className="flex h-11 items-center gap-2 rounded-lg border border-sidebar-border bg-brand-elevated px-3 text-sm group-data-[collapsible=icon]:justify-center group-data-[collapsible=icon]:px-0">
+        <div className="flex h-11 items-center gap-2 rounded-lg border border-sidebar-border bg-brand-elevated px-3 text-sm group-data-[collapsible=icon]:hidden">
           <ShieldCheck className="size-4 shrink-0 text-brand-accent" />
           <span className="group-data-[collapsible=icon]:hidden">Platform</span>
         </div>
       </SidebarHeader>
-      <SidebarContent className="px-2">
+      <SidebarContent className="portal-scroll px-2 group-data-[collapsible=icon]:overflow-y-auto group-data-[collapsible=icon]:px-0">
         {groups.map((group) => (
-          <SidebarGroup key={group.label}>
-            <SidebarGroupLabel className="mb-2 uppercase tracking-wider text-muted-foreground">
+          <SidebarGroup
+            key={group.label}
+            className="group-data-[collapsible=icon]:py-1"
+          >
+            <SidebarGroupLabel className="mb-2 uppercase tracking-wider text-muted-foreground group-data-[collapsible=icon]:hidden">
               {group.label}
             </SidebarGroupLabel>
             <SidebarGroupContent>
@@ -109,9 +112,9 @@ export function AppSidebar() {
           </SidebarGroup>
         ))}
       </SidebarContent>
-      <SidebarFooter className="px-3 pb-3">
-        <SidebarSeparator className="mx-0 mb-2" />
-        <div className="flex items-center gap-3 py-2 group-data-[collapsible=icon]:justify-center">
+      <SidebarFooter className="px-3 pb-3 group-data-[collapsible=icon]:p-2">
+        <SidebarSeparator className="mx-0 mb-2 group-data-[collapsible=icon]:mb-1" />
+        <div className="flex items-center gap-3 py-2 group-data-[collapsible=icon]:justify-center group-data-[collapsible=icon]:py-1">
           <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-brand-selected text-xs">
             SO
           </span>

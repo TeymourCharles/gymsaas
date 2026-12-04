@@ -1,0 +1,17 @@
+export const tenantPages = [
+  { slug: "dashboard", title: "Dashboard" },
+  { slug: "customers", title: "Customers" },
+  { slug: "membership-plans", title: "Membership Plans" },
+  { slug: "memberships", title: "Memberships" },
+  { slug: "payments", title: "Payments" },
+  { slug: "outstanding-balances", title: "Outstanding Balances" },
+  { slug: "check-in", title: "Check-in / Check-out" },
+  { slug: "attendance", title: "Attendance" },
+  { slug: "reports", title: "Reports" },
+  { slug: "branches", title: "Branches" },
+  { slug: "payment-methods", title: "Payment Methods" },
+  { slug: "users", title: "Users" },
+  { slug: "roles", title: "Roles" },
+  { slug: "subscription", title: "Subscription" },
+  { slug: "audit-logs", title: "Audit Logs" },
+] as const;
